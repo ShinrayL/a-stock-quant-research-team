@@ -1,0 +1,13 @@
+# A股量化投资研究团队 - Python 依赖
+
+# 数据处理
+pandas>=1.5.0
+numpy>=1.24.0
+
+# 工具
+python-dateutil>=2.8.0
+
+# 可选：用于高级分析
+# scipy>=1.10.0
+# matplotlib>=3.7.0
+# jupyter>=1.0.0
